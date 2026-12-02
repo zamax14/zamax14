@@ -5,7 +5,6 @@
 AI Engineer from Guadalajara, Mexico. I build retrieval systems, agents and MCP servers, plus the
 unglamorous parts that keep them alive. Most of it speaks Spanish.
 
-- 🏛️ **[IIEG](https://iieg.jalisco.gob.mx/)**: AI Engineer + Software Dev + Data Engineer + whatever's needed that week
 - 🧪 **[Datzin](https://datzin.com.mx)**: co-founder, aspiring tech communicator, maker of for-fun projects in case one of them turns into something someday
 - 🧩 **Ixti**: AI consultant
 - 🎓 **UdeG**: M.Sc. thesis on Spanish embeddings that help agents pick the right tool
